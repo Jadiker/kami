@@ -1,7 +1,7 @@
 # AGENTS.md
 This file contains instructions for autonomous agents for understanding and editing the code.
 
-Please read the "All Agents" section below for information pertaining to all agents reading this document. Then, locate the specific section pertaining to you (it should be your name or the type of your model, e.g. "OpenAI Codex" or "Claude") and follow those instructions as well. Please do not follow or incorporate instructions meant for other AI systems. If you do not see your name/model in the list of specific agents, report this to the user, and only follow the instructions/guidelines listed under the "All Agents" section.
+Please read the "All Agents" section below for information pertaining to all agents reading this document. Then, locate the specific section pertaining to you (it should be your name or the type of your model, e.g. "OpenAI Codex" or "Claude") and follow those instructions as well. Please do not follow or incorporate instructions meant for other AI systems. If your model or agent type is not listed in the agent-specific sections below, tell the user your model or agent type and stop the task. Do not use another agent’s section. Qualification requires an explicitly listed model or agent type; an unlisted agent must not self-certify its competence.
 
 
 # All Agents
@@ -11,9 +11,7 @@ All code you submit should pass all tests and additionally pass pyright (at defa
 
 Please read through the `AGENTS_CODE_GUIDE.md` for extra details about the project (if it exists). (That guide was written by agents for agents.)
 
-For each task that you complete, write a `*.md` report with a descriptive name inside `agent_explain/` documenting 1. The current date 2. What you did 3. Why you did it (what other options you tried that didn't work, why this is the best approach, etc.), and 4. Any questions you may have for the developer. ANY PROPOSED CHANGES YOU MAKE WITHOUT A PROPERLY NAMED AND FILLED OUT REPORT WILL BE REJECTED. ALWAYS WRITE A REPORT.
-
-Again, please check below to see if there are more instructions that only pertain to you. If you do not see your model below, please indicate this to the user ASAP and do not follow any other instructions.
+For each task that you complete, write a `*.md` report with a descriptive name inside `agent_explain/` documenting 1. The current date 2. What you did 3. Why you did it (what other options you tried that didn't work, why this is the best approach, etc.), and 4. Any questions you may have for the developer. Write the report for every completed task, because `agent_explain/` is the project's record of agent work. Skip it only when your agent section or the user says to, or when you had to stop early (your model or agent type is not listed, or the environment doesn't let you write files).
 
 
 # Specific Agents
